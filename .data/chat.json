@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "id": "0dd9309940d9df08",
+      "name": "pablomontess666",
+      "color": "#b91c1c",
+      "joinedAt": 1797632660715,
+      "lastSeenAt": 1797637682729
+    }
+  ],
+  "messages": [
+    {
+      "id": "m_1797632671605_f97e0490",
+      "userId": "0dd9309940d9df08",
+      "userName": "pablomontess666",
+      "userColor": "#b91c1c",
+      "text": "holis",
+      "createdAt": 1797632671605
+    }
+  ]
+}

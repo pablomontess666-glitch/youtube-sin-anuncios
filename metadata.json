@@ -1,0 +1,6 @@
+{
+  "name": "PuroTube",
+  "description": "Explora y reproduce videos de YouTube en una interfaz limpia sin anuncios, con búsqueda real, modo cine y listas locales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
